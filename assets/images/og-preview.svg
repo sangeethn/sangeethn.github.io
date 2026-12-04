@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Sangeeth N — Computer Science Educator and Systems Technologist">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E3A8A" stroke-width="1" opacity="0.35" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#090D16" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <rect x="64" y="64" width="1072" height="502" fill="none" stroke="#1D4ED8" stroke-width="2" />
+  <rect x="96" y="104" width="320" height="38" rx="4" fill="#1D4ED8" />
+  <text x="114" y="129" fill="#FFFFFF" font-family="monospace" font-size="16" font-weight="600" letter-spacing="1.5">COMPUTER SCIENCE · TRIVANDRUM</text>
+  <text x="96" y="232" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700" letter-spacing="-2">Sangeeth N</text>
+  <text x="96" y="294" fill="#93C5FD" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="500">Assistant Professor, Researcher &amp; Former Industry Engineer</text>
+  <line x1="96" y1="354" x2="1104" y2="354" stroke="#1E40AF" stroke-width="1.5" />
+  <text x="96" y="418" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="24">Marian Engineering College · M.Tech CSE (9.44 CGPA) · UGC-NET</text>
+  <text x="96" y="462" fill="#9CA3AF" font-family="monospace" font-size="20">NLIDB &amp; HMM Research · Enterprise Java · Relational Databases · Pedagogy</text>
+  <text x="96" y="532" fill="#60A5FA" font-family="monospace" font-size="20">sangeeth90@gmail.com</text>
+</svg>

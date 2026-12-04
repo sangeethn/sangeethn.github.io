@@ -1,0 +1,5 @@
+# Keep original unredacted source CV and raw portrait file local only
+sc_cv.pdf
+ML2312373 pp.jpg
+.DS_Store
+Thumbs.db

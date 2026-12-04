@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curriculum Vitae — Sangeeth N</title>
+  <meta
+    name="description"
+    content="Printable academic and engineering Curriculum Vitae of Sangeeth N, Assistant Professor of Computer Science in Trivandrum."
+  />
+  <meta name="theme-color" content="#1D4ED8" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body data-page="cv">
+  <a class="skip-link" href="#cv-main">Skip to CV content</a>
+
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SN</span>
+        <span class="brand-meta">
+          <span class="brand-name">Sangeeth N</span>
+          <span class="brand-sub">PRINTABLE CV</span>
+        </span>
+      </a>
+      <div class="btn-group">
+        <a class="btn btn-secondary btn-sm" href="index.html">&larr; Back to Portfolio</a>
+        <button id="print-cv-btn" type="button" class="btn btn-primary btn-sm">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="cv-main" class="cv-shell">
+    <div class="container">
+      <article class="cv-sheet" aria-label="Curriculum Vitae of Sangeeth N">
+        <div class="cv-top">
+          <div class="cv-person">
+            <div class="portrait-frame">
+              <img
+                src="assets/images/sangeeth-portrait.jpg"
+                alt="Portrait photograph of Sangeeth N"
+                width="163"
+                height="201"
+              />
+            </div>
+            <div>
+              <span class="eyebrow">Curriculum Vitae</span>
+              <h1 class="section-title">Sangeeth N</h1>
+              <p class="section-lead">Assistant Professor in Computer Science · Former Systems Engineer</p>
+              <p class="work-summary">
+                Trivandrum, Kerala, India &middot;
+                <a href="mailto:sangeeth90@gmail.com">sangeeth90@gmail.com</a> &middot;
+                Languages: English, Malayalam, Tamil
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <section aria-labelledby="cv-exp-heading">
+          <h2 id="cv-exp-heading" class="cv-section-title">Professional Experience</h2>
+          <ol id="cv-experience" class="timeline"></ol>
+        </section>
+
+        <div class="cv-two-col">
+          <section aria-labelledby="cv-edu-heading">
+            <h2 id="cv-edu-heading" class="cv-section-title">Education</h2>
+            <ul id="cv-education" class="edu-list"></ul>
+          </section>
+
+          <section aria-labelledby="cv-pub-heading">
+            <h2 id="cv-pub-heading" class="cv-section-title">Publications</h2>
+            <ul id="cv-publications" class="cert-list"></ul>
+          </section>
+        </div>
+
+        <div class="cv-two-col">
+          <section aria-labelledby="cv-cert-heading">
+            <h2 id="cv-cert-heading" class="cv-section-title">Certifications &amp; Training</h2>
+            <ul id="cv-certifications" class="cert-list"></ul>
+          </section>
+
+          <section aria-labelledby="cv-skill-heading">
+            <h2 id="cv-skill-heading" class="cv-section-title">Technical Capabilities &amp; GATE</h2>
+            <div id="cv-skills" class="cert-list"></div>
+            <div class="gate-box" style="margin-top: 0.75rem;">
+              <h3 class="gate-title">GATE Qualification Record (CS)</h3>
+              <table class="gate-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Year</th>
+                    <th scope="col">Score</th>
+                    <th scope="col">All India Rank</th>
+                  </tr>
+                </thead>
+                <tbody id="cv-gate-body"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer dark-band no-print">
+    <div class="container footer-inner">
+      <p>Public CV view — private phone number and home street address intentionally omitted.</p>
+      <div class="footer-links">
+        <a href="index.html">Portfolio</a>
+        <a href="mailto:sangeeth90@gmail.com">sangeeth90@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/portfolio.js" defer></script>
+  <script src="scripts/render.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
